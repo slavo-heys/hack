@@ -1,0 +1,5 @@
+/home/black/hack/qt-wifi-app/build/CMakeFiles/qt_wifi_scanner.dir
+/home/black/hack/qt-wifi-app/build/CMakeFiles/edit_cache.dir
+/home/black/hack/qt-wifi-app/build/CMakeFiles/rebuild_cache.dir
+/home/black/hack/qt-wifi-app/build/CMakeFiles/qt_wifi_scanner_autogen_timestamp_deps.dir
+/home/black/hack/qt-wifi-app/build/CMakeFiles/qt_wifi_scanner_autogen.dir

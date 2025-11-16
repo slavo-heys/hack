@@ -1,0 +1,7 @@
+{
+    "anonymizeMAC": false,
+    "autoRefresh": false,
+    "interval": 10,
+    "nmcliPath": "nmcli",
+    "passiveMode": false
+}
